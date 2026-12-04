@@ -1,0 +1,39 @@
+# Entregables
+
+- [x] **Responsive, accesibilidad y rendimiento móvil**
+  - Prioridad absoluta para teléfono: mobile-first diseñado primero para 360–430 px, luego adaptable a tablet y escritorio.
+  - Botones táctiles de mínimo 48 px de alto; no debe haber scroll horizontal en ninguna sección; compatible con iPhone con notch (safe-area).
+  - Carga rápida: imágenes con `loading="lazy"` salvo las del hero; URL Cloudinary transformada con `f_auto,q_auto,w_800`; video con imagen poster y atributos `autoplay muted loop playsinline`.
+  - Respetar `prefers-reduced-motion`, desactivar animaciones fuertes y mostrar imagen fija en lugar de video; en conexión lenta o ahorro de datos, mostrar imagen fija en lugar del video.
+  - Todo el contenido en español; atributo `alt` descriptivo en todas las imágenes.
+- [x] **Identidad, pantalla de carga y hero**
+  - Pantalla de carga con el video de animación del logo a pantalla completa, una sola vez por visita, duración máxima de 3 segundos, botón discreto «Saltar», se desvanece al terminar o cuando la página esté lista.
+  - Hero con video de fondo en bucle sin audio, logo, frase corta, texto que aparece palabra por palabra y botón principal «Reserva tu cita» a WhatsApp con pulso suave.
+  - Usar la foto de letrero neón como logo en cabecera y carga; sugerir el nombre con tipografía elegante si el fondo no queda bien.
+- [x] **Servicios y contacto por WhatsApp**
+  - Presentar 3 o 4 tarjetas resumen para Uñas acrílicas, Pedicura Spa con masaje, Builder Gel y Base Ruber; cada una con botón «Consultar» hacia WhatsApp.
+  - Número: `5356836220`; base: `https://wa.me/5356836220`.
+  - Debe existir botón flotante fijo abajo a la derecha, con rebote y pulso suave, y botón WhatsApp en cada sección; todos los enlaces WhatsApp incluyen texto prellenado construido con `encodeURIComponent`, y abren en pestaña nueva con `target="_blank" rel="noopener noreferrer"`.
+  - Texto general/flotante/hero: «Hola Yaniris, quiero reservar una cita 💅». Servicios: «Hola Yaniris, quiero consultar sobre [nombre del servicio] 💅».
+- [x] **Precios exactos y tarjetas**
+  - Servicios: Base Ruber: 2.50 USD; Reforzamiento Builder Gel: 4 USD; Reconstrucción de una uña aparte: mostrar «Consultar precio» con botón WhatsApp.
+  - Uñas acrílicas (precio / retoque): Cortas 4 USD / 3 USD; #2 5 USD / 4 USD; #3 y #4 7 USD / 6 USD; #5 y #6 8 USD / 7 USD; Adelante 10 USD / 9 USD.
+  - Añadir nota breve: Cortas, #2, #3, #4, #5, #6 y Adelante se refieren al largo de la uña.
+  - Pedicura Spa con masaje: Pintura en gel 1.50 USD; Base Ruber 2.50 USD; Builder gel 2.70 USD; Acrílico en dedos gordos 3 USD; servicio de bombas efervescentes para pedicura + 700 CUP.
+  - Tarjetas de precios tipo GlowCard, brillo que sigue dedo o cursor; aparecen en cascada al hacer scroll; en móvil se apilan en una columna con ancho completo y espacio cómodo.
+  - Cada tarjeta incluye botón «Reservar» con mensaje apropiado: servicio o tamaño, precio y «¿Qué disponibilidad tienes?». Reconstrucción de uña: «Hola Yaniris, quiero consultar el precio de una reconstrucción de uña».
+- [x] **Galería, estudio y reserva**
+  - Galería: carrusel circular con las siete fotos de resultados suministradas; CTA «Quiero este diseño» con mensaje «Hola Yaniris, me gustó un diseño de tu galería y quiero uno parecido 💖».
+  - Carrusel draggable, cardWidth aproximado 180–200 px en móvil; respetar accesibilidad y movimiento reducido.
+  - Estudio: cuatro fotos del local, frase breve sobre el ambiente, CTA «Visítanos»; mensaje «Hola Yaniris, quiero visitar tu estudio, ¿qué horarios tienes disponibles?»; las fotos entran con zoom suave/parallax respetuoso.
+  - Cómo reservar: tres pasos: 1. Escríbeme por WhatsApp, 2. Elige tu diseño y servicio, 3. Confirma tu cita; botón «Escríbeme» con mensaje general.
+- [x] **Ubicación y pie de página**
+  - Ubicación solo ubicación, sin horario ni dirección escrita; frase breve y botón grande «Cómo llegar» que abre `https://maps.app.goo.gl/xdEk34fdq8XKNJUH8` en pestaña nueva, sin iframe; tarjeta decorativa con icono de pin opcional y botón WhatsApp.
+  - Footer con video de fondo en bucle sin audio y capa oscura para legibilidad, logo, botón «Contactar» WhatsApp y enlace «Cómo llegar» al mapa; no añadir horarios.
+  - CTA WhatsApp de ubicación usa «Hola Yaniris, quiero reservar una cita 💅»; footer usa el mismo mensaje.
+- [x] **Marca, accesibilidad, SEO y restricciones**
+  - Usar solo paleta: #E6168F, #A8567E, #E8A0B4, #F4C9D4; neutros #FFF8FA, #3A1A2B y #FFFFFF. Blanco sobre #E6168F solo en botones con letra grande/negrita (16 px o más), nunca en párrafos pequeños.
+  - SEO: título «Yaniris Salazar Nail Studio | Uñas acrílicas y pedicura spa», meta descripción y Open Graph con imagen de vista previa para compartir por WhatsApp.
+  - Favicon con «Y» del logo y nombre del negocio en la pestaña.
+  - No inventar dirección escrita, horarios, redes sociales ni testimonios.
+  - Entregar código completo y funcional, estructura de archivos, instrucciones para instalar/ejecutar y recomendaciones para publicar.
